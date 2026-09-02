@@ -1,4 +1,13 @@
-# Repositório para estudos [Git e Github]
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Estudos Git" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+</p>
+
+Referência pessoal de comandos de **Git** e **GitHub**, organizada por tema para consulta rápida.
 
 ## 🚀 Inicialização de Repositório
 
@@ -109,13 +118,13 @@ As tags são utilizadas para marcar versões importantes do projeto, como releas
 ---
 
 ## ✅ Boas Práticas Utilizadas
-```
+
 - Commits pequenos e objetivos  
 - Mensagens de commit claras e descritivas  
 - Uso de branch principal (`main`)  
 - Organização e documentação do repositório  
-- Histórico limpo e fácil de entender  
-``` 
+- Histórico limpo e fácil de entender
+
 ---
 
 ## 📚 Glossário Git & GitHub
