@@ -1,15 +1,18 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Estudos Git" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <img src="./assets/banner-light.svg" width="100%" alt="Estudos Git">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E6EDF3"><img src="https://img.shields.io/badge/Git-EFF2F5?style=flat-square&logo=git&logoColor=1F2328" height="22" alt="Git"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=E6EDF3"><img src="https://img.shields.io/badge/GitHub-EFF2F5?style=flat-square&logo=github&logoColor=1F2328" height="22" alt="GitHub"></picture>
 </p>
 
 Referência pessoal de comandos de **Git** e **GitHub**, organizada por tema para consulta rápida.
 
-## 🚀 Inicialização de Repositório
+## Inicialização de Repositório
 
 **`git init`**  
 ➜ Inicia um novo repositório Git local.
@@ -19,7 +22,7 @@ Referência pessoal de comandos de **Git** e **GitHub**, organizada por tema par
 
 ---
 
-## 📝 Controle de Alterações
+## Controle de Alterações
 
 **`git status`**  
 ➜ Exibe o estado atual do repositório.
@@ -35,7 +38,7 @@ Referência pessoal de comandos de **Git** e **GitHub**, organizada por tema par
 
 ---
 
-## 🕒 Histórico de Commits
+## Histórico de Commits
 
 **`git log`**  
 ➜ Exibe o histórico completo de commits.
@@ -45,7 +48,7 @@ Referência pessoal de comandos de **Git** e **GitHub**, organizada por tema par
 
 ---
 
-## 🌱 Branches (Ramificações)
+## Branches (Ramificações)
 
 **`git branch`**  
 ➜ Lista todas as branches locais.
@@ -64,7 +67,7 @@ Referência pessoal de comandos de **Git** e **GitHub**, organizada por tema par
 
 ---
 
-## 🌐 Repositório Remoto (GitHub)
+## Repositório Remoto (GitHub)
 
 **`git remote -v`**  
 ➜ Lista repositórios remotos configurados.
@@ -86,7 +89,7 @@ Referência pessoal de comandos de **Git** e **GitHub**, organizada por tema par
 
 ---
 
-## 🏷️ Tags e Versionamento
+## Tags e Versionamento
 
 As tags são utilizadas para marcar versões importantes do projeto, como releases estáveis.
 
@@ -107,7 +110,7 @@ As tags são utilizadas para marcar versões importantes do projeto, como releas
 
 ---
 
-## ♻️ Desfazer Alterações
+## Desfazer Alterações
 
 **`git reset arquivo`**  
 ➜ Remove o arquivo da staging area sem apagar alterações locais.
@@ -117,7 +120,7 @@ As tags são utilizadas para marcar versões importantes do projeto, como releas
 
 ---
 
-## ✅ Boas Práticas Utilizadas
+## Boas Práticas Utilizadas
 
 - Commits pequenos e objetivos  
 - Mensagens de commit claras e descritivas  
@@ -127,7 +130,7 @@ As tags são utilizadas para marcar versões importantes do projeto, como releas
 
 ---
 
-## 📚 Glossário Git & GitHub
+## Glossário Git & GitHub
 
 **->Commit**  
 Registro permanente de uma alteração no repositório. Cada commit representa um ponto específico da evolução do projeto, contendo autor, data e mensagem descritiva.
@@ -161,7 +164,7 @@ Registro de problemas, bugs, melhorias ou tarefas. Serve como ferramenta de orga
 
 ---
 
-## 🔐 Autenticação e Segurança
+## Autenticação e Segurança
 
 ### Métodos de Autenticação
 
@@ -179,7 +182,7 @@ Registro de problemas, bugs, melhorias ou tarefas. Serve como ferramenta de orga
 
 ---
 
-### 🔑 Chaves e Modelos de Implementação de Segurança
+### Chaves e Modelos de Implementação de Segurança
 
 - **SSO (Single Sign-On)**  
   Permite que o usuário acesse múltiplos sistemas com uma única autenticação. Muito usado em empresas para integrar GitHub a provedores corporativos (ex: Google, Azure AD).
